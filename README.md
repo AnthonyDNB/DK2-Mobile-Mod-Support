@@ -58,3 +58,9 @@ Replace these lines in your doctrine unit file(s) from this:
    <Action type="TriggerEvent" target="GUI_GAME_DOCTRINE_REMOVE"/>
 </OnRClickDown>
 ```
+To this:
+```
+<OnCursorDown>
+   <Action type="Show" target="Doctrine_Node_Tooltip"/>
+</OnCursorDown>`
+```

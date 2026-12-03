@@ -23,6 +23,8 @@ By extension adding maps will work fine but trumbnails wont show up properly.
    ```text
    Android/data/com.khg.doorkicker2/
 5. Launch the game: Open Door Kickers 2 on your device, the mod button will now appear on the main menu.
+6. Transferring Mods: Copy any mods you want to transfer to the mod data directory:
+``` Android/data/com.khg.doorkicker2/mods ``` 
 
 # For Mod Developers
 

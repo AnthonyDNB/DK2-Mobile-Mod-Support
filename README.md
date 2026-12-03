@@ -22,7 +22,10 @@ By extension adding maps will work fine but trumbnails wont show up properly.
 4. **Transfer to your device:** Connect your Android device to your PC and copy the `Data` folder into the game's data directory: ```Android/data/com.khg.doorkicker2/```
 5. **Launch the game:** Open Door Kickers 2 on your device, the mod button will now appear on the main menu.
 6. **Transferring Mods:** Copy any mods you want to transfer to the mods data directory:
-``` Android/data/com.khg.doorkicker2/mods ``` 
+``` Android/data/com.khg.doorkicker2/mods ```
+
+## Ported Mods List
+**[Project ARES](https://github.com/LARP-Squad/Project-ARES-Mobile)**
 
 # For Mod Developers
 

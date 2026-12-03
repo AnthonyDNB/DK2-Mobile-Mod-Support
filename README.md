@@ -18,12 +18,10 @@ By extension adding maps will work fine but trumbnails wont show up properly.
 ## Quick Start Guide
 1. **Download the files:** Download the ZIP archive to your PC.
 2. **Close the game:** Ensure *Door Kickers 2* is completely closed on your Android device (not running in the background).
-3. **Extract the folder:** Unzip the downloaded archive on your PC to locate the `DATA` folder.
-4. **Transfer to your device:** Connect your Android device to your PC and copy the `DATA` folder into the game's data directory:
-   ```text
-   Android/data/com.khg.doorkicker2/
+3. **Extract the folder:** Unzip the downloaded archive on your PC to locate the `Data` folder.
+4. **Transfer to your device:** Connect your Android device to your PC and copy the `Data` folder into the game's data directory: ```Android/data/com.khg.doorkicker2/```
 5. Launch the game: Open Door Kickers 2 on your device, the mod button will now appear on the main menu.
-6. Transferring Mods: Copy any mods you want to transfer to the mod data directory:
+6. Transferring Mods: Copy any mods you want to transfer to the mods data directory:
 ``` Android/data/com.khg.doorkicker2/mods ``` 
 
 # For Mod Developers

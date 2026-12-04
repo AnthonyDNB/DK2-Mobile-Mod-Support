@@ -25,8 +25,8 @@ By extension adding maps will work fine but trumbnails wont show up properly.
 ``` Android/data/com.khg.doorkicker2/mods ```
 
 ## Ported Mods List
-**[Project ARES](https://github.com/LARP-Squad/Project-ARES-Mobile)**
-**[United States Armed Forces](https://www.nexusmods.com/doorkickers2/mods/398?tab=description)**
+**[Project ARES](https://github.com/LARP-Squad/Project-ARES-Mobile)**<br>
+**[United States Armed Forces](https://www.nexusmods.com/doorkickers2/mods/398?tab=description)**<br>
 
 # For Mod Developers
 

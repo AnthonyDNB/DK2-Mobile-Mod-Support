@@ -27,7 +27,7 @@ By extension adding maps will work fine but trumbnails wont show up properly.
 ## Ported Mods List
 **[Project ARES](https://github.com/LARP-Squad/Project-ARES-Mobile)**<br>
 **[United States Armed Forces](https://www.nexusmods.com/doorkickers2/mods/398?tab=description)**<br>
-
+**[Nowheraki Ground Forces](https://www.nexusmods.com/doorkickers2/mods/399)**<br>
 # For Mod Developers
 
 To port an existing PC mod to the mobile version, you will need to convert your DDS textures to the mobile ASTC format, adapt your GUI XML files (such as Custom Deploys), and change some lines in your Doctrine xml file for it to work properly.
